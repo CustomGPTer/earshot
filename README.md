@@ -10,7 +10,26 @@
 
 ## About Earshot
 
-Earshot is a free podcast app for Android with over 19,000 podcasts built in, sorted by category: a speed for each show, skip the start, bookmarks, a queue, show notes with chapters, tidy downloads and Android Auto. No adverts in the app, no account.
+Earshot comes with over 19,000 podcasts sorted into lists by category, and can add any other. A speed for each show, chapters, bookmarks, and downloads that tidy themselves.
+
+### Finding
+
+- **Over 19,000 built in:** Sorted into 111 lists by category, ready the moment you open the app.
+- **Today's chart:** The top podcasts in your country, or another country's.
+- **Search and links:** Search a public directory, paste a feed link, or bring a whole list over from a file.
+
+### Listening
+
+- **A speed for each show:** Or one for every podcast, with trim silence and voice boost.
+- **Skip the start:** Skip the same intro on every episode of a show.
+- **Chapters and show notes:** Chapters worked out from the timestamps in the notes, with links you can tap.
+- **Sleep timer, bookmarks and a queue:** Stop at the end of an episode, mark a moment with a note, and line up what is next.
+
+### Tidy
+
+- **Downloads that look after themselves:** On Wi-Fi only if you like, a set number kept for each show, and played ones cleared.
+- **Android Auto:** Your podcasts and queue in the car.
+- **Backup:** Everything in one file, and moving over from Airwave.
 
 ## Download the Earshot APK
 
